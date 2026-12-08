@@ -791,3 +791,162 @@ img, svg { max-width: 100%; }
   .button, .tag, .card, .checklist li, .prompts li { border: 1px solid CanvasText; }
   .steps > li::before { border: 2px solid CanvasText; }
 }
+
+/* =====================================================================
+   PHASE 2 ADDITIONS
+   Styles for the Student Tools + Resources page and new page sections.
+   ===================================================================== */
+
+/* Video embed spacing on the home page */
+.video-feature .video-embed { margin-top: var(--space-5); }
+
+/* Short lists that sit in two columns on wider screens */
+.two-col { columns: 2 14rem; column-gap: var(--space-6); }
+.two-col li { break-inside: avoid; }
+
+/* Enrollment tools: two cards side by side */
+.tools-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+.tools-grid .card ul { color: var(--color-ink-soft); }
+
+/* Numbered how-to guide (registration steps) */
+.guide {
+  list-style: none;
+  counter-reset: guide;
+  padding: 0;
+  margin: var(--space-5) 0;
+  display: grid;
+  gap: var(--space-3);
+}
+.guide li {
+  counter-increment: guide;
+  position: relative;
+  padding: var(--space-3) var(--space-4) var(--space-3) 3.75rem;
+  margin: 0;
+  background: var(--color-cream);
+  border-radius: var(--radius-small);
+  min-height: 3rem;
+  display: flex;
+  align-items: center;
+}
+.guide li::before {
+  content: counter(guide);
+  position: absolute;
+  left: var(--space-3);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  background: var(--color-forest);
+  color: var(--color-white);
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+/* Planning tools and quick link lists */
+.tool-list { list-style: none; padding: 0; }
+.tool-list li { padding-left: var(--space-5); border-left: 3px solid var(--color-gold); }
+.quick-list { list-style: none; padding: 0; margin-top: var(--space-5); }
+.quick-list li { margin: 0; border-bottom: 1px solid var(--color-border); }
+.quick-list a { display: block; padding: var(--space-3) 0; font-weight: 600; }
+
+/* Pointer to the resource page under the home page cards */
+.resource-pointer { margin-top: var(--space-6); text-align: center; color: var(--color-ink-soft); }
+.resource-pointer a { font-weight: 650; }
+
+/* ---------- Most Frequently Used tiles ---------- */
+.quick-tiles {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+}
+.quick-tile {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-5);
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-bottom: 4px solid var(--color-forest);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  color: var(--color-ink);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.quick-tile:hover { border-bottom-color: var(--color-terracotta); color: var(--color-ink); transform: translateY(-2px); }
+.quick-tile .card__icon { margin-bottom: var(--space-2); }
+.quick-tile__title { font-family: var(--font-heading); font-size: 1.3rem; font-weight: 600; color: var(--color-forest-dark); }
+.quick-tile__text { color: var(--color-ink-soft); font-size: var(--text-small); }
+
+/* ---------- Expandable categories (native <details>) ---------- */
+.narrow-wide { max-width: 56rem; }
+.accordion {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  margin-bottom: var(--space-4);
+  box-shadow: var(--shadow);
+}
+.accordion summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  cursor: pointer;
+  list-style: none;
+  border-radius: var(--radius);
+  min-height: 44px;
+}
+.accordion summary::-webkit-details-marker { display: none; }
+.accordion summary::after {
+  content: "";
+  margin-left: auto;
+  flex-shrink: 0;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-right: 2.5px solid var(--color-forest);
+  border-bottom: 2.5px solid var(--color-forest);
+  transform: rotate(45deg) translateY(-3px);
+  transition: transform 0.15s ease;
+}
+.accordion[open] summary::after { transform: rotate(-135deg) translateY(-3px); }
+.accordion summary:hover .accordion__title { text-decoration: underline; text-underline-offset: 0.18em; }
+.accordion__icon {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2.75rem; height: 2.75rem; border-radius: 0.85rem;
+  background: var(--color-sage-light); color: var(--color-forest); flex-shrink: 0;
+}
+.accordion__icon svg { width: 1.4rem; height: 1.4rem; }
+.accordion__label { display: flex; flex-direction: column; }
+.accordion__title { font-family: var(--font-heading); font-size: var(--text-h3); font-weight: 600; color: var(--color-forest-dark); line-height: 1.25; }
+.accordion__hint { font-size: var(--text-small); color: var(--color-ink-soft); }
+.accordion__body { padding: 0 var(--space-5) var(--space-5); }
+
+.resource-list { list-style: none; padding: 0; margin: 0; }
+.resource-list li { margin: 0; padding: var(--space-4) 0; border-top: 1px solid var(--color-border); }
+.resource-list h3 { font-family: var(--font-body); font-size: 1.05rem; font-weight: 700; margin-bottom: var(--space-1); }
+.resource-list p { color: var(--color-ink-soft); margin-bottom: var(--space-2); }
+.resource-list__links { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); }
+.resource-list__links a { font-weight: 650; }
+.resource-list .verify { margin-top: var(--space-2); }
+
+@media (max-width: 30rem) {
+  .accordion summary { padding: var(--space-4); }
+  .accordion__body { padding: 0 var(--space-4) var(--space-4); }
+}
+
+/* Compact quick tiles on phones: icon beside the text */
+@media (max-width: 40rem) {
+  .quick-tiles { gap: var(--space-3); }
+  .quick-tile {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: var(--space-4);
+    align-items: center;
+    padding: var(--space-4);
+  }
+  .quick-tile .card__icon { grid-row: span 2; margin: 0; }
+  .quick-tile__title { font-size: 1.15rem; }
+}

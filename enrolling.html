@@ -36,6 +36,7 @@
           <li><a href="exploring.html">Exploring ECED</a></li>
           <li><a href="enrolling.html" aria-current="page">Ready to Enroll</a></li>
           <li><a href="preparing.html">Preparing for Classes</a></li>
+          <li><a href="resources.html">Student Tools + Resources</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -59,13 +60,23 @@
           <p>Here's an overview of the path from applying to registering for your first courses.</p>
           <p>Take it one step at a time, and reach out whenever you have questions.</p>
         </div>
+        <nav class="page-toc" aria-labelledby="toc-heading">
+          <h2 id="toc-heading">On this page</h2>
+          <ul>
+            <li><a href="#steps">Enrollment steps</a></li>
+            <li><a href="#advising">What to expect in advising</a></li>
+            <li><a href="#eservices">eServices</a></li>
+            <li><a href="#degree-audit">Your degree audit</a></li>
+            <li><a href="#how-to-register">How to register</a></li>
+          </ul>
+        </nav>
       </div>
     </section>
 
     <!-- ===================== ENROLLMENT STEPS =====================
          Each step is one <li>. The step numbers are added automatically,
          so you can reorder or add steps without renumbering. -->
-    <section class="section" aria-labelledby="steps-heading">
+    <section class="section" id="steps" aria-labelledby="steps-heading">
       <div class="container narrow">
         <h2 id="steps-heading" class="visually-hidden">Enrollment steps</h2>
         <ul class="legend" aria-label="What the step labels mean">
@@ -108,7 +119,7 @@
               </div>
               <div class="button-row">
                 <a class="button button--primary" href="https://www.southeastmn.edu/paying-for-college/">Explore Paying for College <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-                <a class="button button--secondary" href="exploring.html#paying">See scholarship resources</a>
+                <a class="button button--secondary" href="resources.html#financial">See scholarship resources</a>
               </div>
             </div>
           </li>
@@ -121,8 +132,9 @@
             <div class="card">
               <p>After your admission is processed, the college will send you information about any orientation and placement requirements that apply to you.</p>
               <p>Keep an eye on your email, including any college email account you're given, so you don't miss these messages.</p>
-              <!-- VERIFY: add a link to orientation/placement information once confirmed -->
-             <div class="button-row">
+              <p>Southeast's new student orientation is completed online. The orientation page explains how to access it.</p>
+              <div class="button-row">
+                <a class="button button--secondary" href="https://www.southeastmn.edu/orientation">Learn about orientation</a>
                 <a class="button button--primary" href="https://www.southeastmn.edu/admissions/">Admissions <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
               </div>
             </div>
@@ -134,15 +146,19 @@
               <span class="tag tag--recommended">Recommended</span>
             </div>
             <div class="card">
-              <p>Advising is a conversation about you: your goals, your schedule, and what will set you up for success. Together, we can think through:</p>
-              <ul>
-                <li>Your educational goals</li>
+              <h3 id="advising">What to expect during advising</h3>
+              <p>Advising is a collaborative conversation about you: your goals, your life, and what will set you up for success. There are no wrong questions, and you don't need to have everything figured out before we meet. Together, we may talk about:</p>
+              <ul class="two-col">
+                <li>Your educational and career goals</li>
+                <li>Previous coursework and experience</li>
                 <li>Which courses to take, and in what order</li>
-                <li>Your work and family responsibilities</li>
+                <li>Work and family responsibilities</li>
                 <li>Full-time or part-time enrollment</li>
                 <li>Accelerated course formats</li>
                 <li>A course load that feels realistic</li>
+                <li>Planning for field experiences</li>
               </ul>
+              <p class="text-soft">Tip: Jot down your questions ahead of time. If you've taken college courses before, it can help to look at your <a href="#degree-audit">degree audit</a> before we meet.</p>
               <a class="button button--primary" href="https://www.calendly.com/rdaley"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Schedule a Conversation with Rachel</a>
             </div>
           </li>
@@ -154,16 +170,71 @@
             </div>
             <div class="card">
               <p>Once you've completed the admission, orientation, and advising steps that apply to you, you'll be ready to register. The college shares registration dates and instructions with admitted students.</p>
-              <a class="button button--primary" href="https://www.southeastmn.edu/eservices/">Register for Courses <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><!-- VERIFY: add a link to registration information once confirmed -->
-              <p class="verify"><strong>To confirm:</strong> Add a link to Southeast's registration information or calendar.</p>
+              <a class="button button--primary" href="https://www.southeastmn.edu/eservices/">Register for Courses <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <p class="mt-6"><a href="#how-to-register">See how to register, step by step</a></p>
             </div>
           </li>
         </ol>
       </div>
     </section>
 
+    <!-- ===================== ENROLLMENT TOOLS: eSERVICES, DARS, REGISTRATION =====================
+         General guidance only. Course-specific Quick Add numbers and term
+         details belong in individual advising emails, not on this page. -->
+    <section class="section section--tint" aria-labelledby="tools-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="tools-heading">Tools You'll Use to Enroll</h2>
+          <p>Two online tools help you register and keep track of your progress. You'll sign in to both with your StarID.</p>
+        </div>
+        <div class="grid tools-grid">
+          <article class="card" id="eservices" tabindex="-1">
+            <span class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4.5" y="5" width="15" height="10.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 19h19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <h3>Your Student Account: Minnesota State eServices</h3>
+            <p>Minnesota State eServices is where you'll manage many important parts of your college experience.</p>
+            <p>You can use eServices to register for courses, review your schedule, check grades, access academic records, and view important account information.</p>
+            <p>You'll sign in using your StarID and password.</p>
+            <div class="button-row">
+              <a class="button button--primary" href="https://eservices.minnstate.edu/">Open Minnesota State eServices <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+            <p class="video-meta"><a href="https://www.southeastmn.edu/eservices/">Southeast's eServices page</a> has step-by-step directions. Forgot your password? <a href="https://starid.minnstate.edu/">Get StarID help</a>.</p>
+          </article>
+          <article class="card" id="degree-audit" tabindex="-1">
+            <span class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>Your Degree Audit: Tracking Your Progress</h3>
+            <p>Your Degree Audit Report (DARS) shows how your coursework applies toward your educational program. You can review:</p>
+            <ul>
+              <li>Requirements you've completed</li>
+              <li>Requirements in progress</li>
+              <li>Requirements you still need</li>
+            </ul>
+            <p>Your degree audit is a helpful planning tool, and it works best alongside advising. Bring it to your advising conversation and we can review it together.</p>
+            <p class="video-meta">You'll find your degree audit in eServices. <a href="https://www.southeastmn.edu/current-students/student-services/in-the-right-direction-videos/">Watch "How to Access and Read Your Degree Audit Report"</a></p>
+          </article>
+        </div>
+
+        <div class="card mt-7" id="how-to-register" tabindex="-1">
+          <h3>How to Register for Courses</h3>
+          <p>When your registration window opens and you know which courses you'll take, here's the general process:</p>
+          <ol class="guide">
+            <li>Sign in to eServices.</li>
+            <li>Select the appropriate academic term.</li>
+            <li>Search for courses, or use the Quick Add numbers provided during advising.</li>
+            <li>Review course details, including dates, credits, and delivery format.</li>
+            <li>Complete registration.</li>
+            <li>Confirm that the courses appear on your schedule.</li>
+          </ol>
+          <p class="text-soft">Your advisor will share the specific courses and Quick Add numbers for your plan. If something doesn't work, reach out before your registration window closes.</p>
+          <div class="button-row">
+            <a class="button button--primary" href="https://eservices.minnstate.edu/">Open eServices</a>
+            <a class="button button--secondary" href="https://www.southeastmn.edu/current-students/student-services/in-the-right-direction-videos/">Watch registration and waitlist videos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ===================== REASSURING REMINDER ===================== -->
-    <section class="section section--tint" aria-labelledby="reminder-heading">
+    <section class="section" aria-labelledby="reminder-heading">
       <div class="container narrow">
         <div class="callout">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
@@ -179,7 +250,7 @@
     </section>
 
     <!-- ===================== NEXT PAGE ===================== -->
-    <section class="section" aria-label="Next step">
+    <section class="section section--warm" aria-label="Next step">
       <div class="container">
         <div class="next-page">
           <p>Already registered? Get ready for your first courses.</p>

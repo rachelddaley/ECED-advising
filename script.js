@@ -39,3 +39,16 @@
   function handleWidth(e) { if (e.matches) setOpen(false); }
   if (desktop.addEventListener) desktop.addEventListener('change', handleWidth);
 })();
+
+/* Open an expandable section when a link points to it
+   (for example, resources.html#financial). Without JavaScript,
+   the link still scrolls to the section's heading. */
+(function () {
+  function openTarget() {
+    if (!location.hash) return;
+    var el = document.getElementById(location.hash.slice(1));
+    if (el && el.tagName === 'DETAILS') el.open = true;
+  }
+  openTarget();
+  window.addEventListener('hashchange', openTarget);
+})();
